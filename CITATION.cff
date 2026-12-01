@@ -1,0 +1,80 @@
+cff-version: 1.2.0
+title: "Extended Reality used in the Treatment of Phantom Limb Pain: Analysis Code"
+message: "If you use this code or data in your research, please cite the original PAIN article and the OSF repository."
+type: software
+authors:
+  - given-names: Eva
+    family-names: Lendaro
+    orcid: "https://orcid.org/0000-0001-9545-7633"
+  - given-names: Eric J.
+    family-names: Earley
+repository-code: "https://github.com/Evalendaro/plp-xr-rct-analysis"
+url: "https://osf.io/86cbm/"
+identifiers:
+  - type: doi
+    value: "10.17605/OSF.IO/86CBM"
+    description: "Archival OSF repository"
+license: MIT
+date-released: "2024-09-16"
+keywords:
+  - phantom limb pain
+  - extended reality
+  - phantom motor execution
+  - phantom motor imagery
+  - randomized controlled trial
+  - neurorehabilitation
+  - MATLAB
+preferred-citation:
+  type: article
+  title: "Extended reality used in the treatment of phantom limb pain: a multicenter, double-blind, randomized controlled trial"
+  authors:
+    - given-names: Eva
+      family-names: Lendaro
+      orcid: "https://orcid.org/0000-0001-9545-7633"
+    - given-names: Corry K.
+      family-names: Van der Sluis
+      orcid: "https://orcid.org/0000-0003-2141-8214"
+    - given-names: Liselotte
+      family-names: Hermansson
+    - given-names: Lina
+      family-names: Bunketorp-Käll
+    - given-names: Helena
+      family-names: Burger
+    - given-names: Els
+      family-names: Keesom
+    - given-names: Cathrine
+      family-names: Widehammar
+    - given-names: Maria
+      family-names: Munoz-Novoa
+    - given-names: Brian E.
+      family-names: McGuire
+    - given-names: Paul
+      family-names: O'Reilly
+    - given-names: Eric J.
+      family-names: Earley
+    - given-names: Sonam
+      family-names: Iqbal
+    - given-names: Morten B.
+      family-names: Kristoffersen
+    - given-names: Anita
+      family-names: Stockselius
+    - given-names: Lena
+      family-names: Gudmundson
+    - given-names: Wendy
+      family-names: Hill
+    - given-names: Martin
+      family-names: Diers
+    - given-names: Kristi L.
+      family-names: Turner
+    - given-names: Thomas
+      family-names: Weiss
+    - given-names: Max
+      family-names: Ortiz-Catalan
+  journal: "Pain"
+  volume: 166
+  issue: 3
+  start: 571
+  end: 586
+  year: 2025
+  month: 3
+  doi: "10.1097/j.pain.0000000000003384"

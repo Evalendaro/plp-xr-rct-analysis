@@ -1,0 +1,15 @@
+# MATLAB temporary and autosave files
+*.asv
+*.m~
+*.mlx~
+*.slx.autosave
+*.mdl.autosave
+
+# Generated analysis output folders created by code/main.m
+* Results/
+code/* Results/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
