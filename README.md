@@ -16,7 +16,7 @@
 
 ## Project Hub & Clinical Trial Impact
 
-This repository hosts the MATLAB statistical analysis codebase and pre-imputed workspace for the international, multicenter, double-blind randomized controlled trial **`NCT03112928`**, led and monitored by **Eva Lendaro** across **9 outpatient clinics in 7 countries** (Sweden, Netherlands, Slovenia, Ireland, Germany, Canada, and the United States; 145 patients screened, 81 randomized).
+This repository hosts the MATLAB statistical analysis codebase and pre-imputed workspace for the international, multicenter, double-blind randomized controlled trial **`NCT03112928`**, led and monitored by **[Eva Lendaro](https://evalendaro.github.io/)** across **9 outpatient clinics in 7 countries** (Sweden, Netherlands, Slovenia, Ireland, Germany, Canada, and the United States; 145 patients screened, 81 randomized).
 
 Across 2018–2026, this clinical trial program has generated **7 peer-reviewed publications** spanning trial methodology, pre-specified biostatistics, primary clinical efficacy, clinician and patient qualitative investigations for both treatment arms, and an RCT-to-home translational case study:
 
