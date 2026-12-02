@@ -1,29 +1,52 @@
 # Extended Reality used in the Treatment of Phantom Limb Pain (RCT Analysis)
 
-[![Paper DOI](https://img.shields.io/badge/PAIN-10.1097%2Fj.pain.0000000000003384-blue)](https://doi.org/10.1097/j.pain.0000000000003384)
+[![PAIN 2025](https://img.shields.io/badge/PAIN%20%282025%29-10.1097%2Fj.pain.0000000000003384-blue)](https://doi.org/10.1097/j.pain.0000000000003384)
 [![OSF DOI](https://img.shields.io/badge/OSF-10.17605%2FOSF.IO%2F86CBM-337ab7)](https://doi.org/10.17605/OSF.IO/86CBM)
 [![ClinicalTrials.gov](https://img.shields.io/badge/ClinicalTrials.gov-NCT03112928-brightgreen)](https://clinicaltrials.gov/study/NCT03112928)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Overview
+[![Statistical Analysis Plan: Trials 2022](https://img.shields.io/badge/SAP%20%7C%20Trials%20%282022%29-10.1186%2Fs13063--021--05962--7-purple)](https://doi.org/10.1186/s13063-021-05962-7)
+[![Study Protocol: BMJ Open 2018](https://img.shields.io/badge/Protocol%20%7C%20BMJ%20Open%20%282018%29-10.1136%2Fbmjopen--2017--021039-purple)](https://doi.org/10.1136/bmjopen-2017-021039)
 
-This repository contains the MATLAB scripts and pre-imputed workspace used for the statistical analyses presented in:
+## Project Hub
 
-> **Extended reality used in the treatment of phantom limb pain: a multicenter, double-blind, randomized controlled trial** (*Pain*, 2025)
+This repository contains the MATLAB scripts and pre-imputed workspace implementing the pre-specified statistical analyses for our international multicenter, double-blind randomized controlled trial (`NCT03112928`):
 
-In this international multicenter, double-blind randomized controlled trial (9 outpatient clinics across 7 countries; `N = 81` randomized, `N = 80` ITT population), we compared **Phantom Motor Execution (PME)** against **Phantom Motor Imagery (PMI)** aided by extended reality (AR/VR) for treating chronic phantom limb pain (PLP). Both therapies led to substantial reductions in PLP (64.5% in PME and 68.2% in PMI, with ~70% of participants experiencing a clinically meaningful pain reduction of >50%), without evidence of superiority of overt execution over motor imagery.
+| Resource | Description | Link / DOI |
+| :--- | :--- | :--- |
+| **Primary Results Article (2025)** | *Pain*, 166(3):571–586 — Open Access (CC-BY 4.0) | [10.1097/j.pain.0000000000003384](https://doi.org/10.1097/j.pain.0000000000003384) · [PMID 39250328](https://pubmed.ncbi.nlm.nih.gov/39250328/) · [PMC11808706](https://pmc.ncbi.nlm.nih.gov/articles/PMC11808706/) |
+| **Statistical Analysis Plan (2022)** | *Trials*, 23(1):138 — Pre-specified analysis plan implemented by this codebase | [10.1186/s13063-021-05962-7](https://doi.org/10.1186/s13063-021-05962-7) · [PMID 35152915](https://pubmed.ncbi.nlm.nih.gov/35152915/) · [PMC8842736](https://pmc.ncbi.nlm.nih.gov/articles/PMC8842736/) |
+| **Study Protocol (2018)** | *BMJ Open*, 8(7):e021039 — Trial design, eligibility, interventions & outcomes | [10.1136/bmjopen-2017-021039](https://doi.org/10.1136/bmjopen-2017-021039) · [PMID 30012784](https://pubmed.ncbi.nlm.nih.gov/30012784/) · [PMC6082487](https://pmc.ncbi.nlm.nih.gov/articles/PMC6082487/) |
+| **Trial Registration** | Pre-registered clinical trial record | [ClinicalTrials.gov NCT03112928](https://clinicaltrials.gov/study/NCT03112928) |
+| **Archival Code Repository** | Official OSF archive mirrored bit-for-bit here | [osf.io/86cbm](https://osf.io/86cbm/) · [10.17605/OSF.IO/86CBM](https://doi.org/10.17605/OSF.IO/86CBM) |
 
 > **Archival Mirror Note:** This GitHub repository mirrors the official Open Science Framework (OSF) project at [osf.io/86cbm](https://osf.io/86cbm/) (DOI: [10.17605/OSF.IO/86CBM](https://doi.org/10.17605/OSF.IO/86CBM)). All MATLAB scripts and the pre-imputed workspace file are bit-for-bit identical to the OSF archive.
 
 ---
 
-## Original Article
+## Overview
 
+In this international multicenter, double-blind randomized controlled trial (9 outpatient clinics across 7 countries; `N = 81` randomized, `N = 80` ITT population), we compared **Phantom Motor Execution (PME)** against **Phantom Motor Imagery (PMI)** aided by extended reality (AR/VR) for treating chronic phantom limb pain (PLP). Both therapies led to substantial reductions in PLP (64.5% in PME and 68.2% in PMI, with ~70% of participants experiencing a clinically meaningful pain reduction of >50%), without evidence of superiority of overt execution over motor imagery.
+
+---
+
+## Trial Publications & Prior Work
+
+### Primary Results Article (*Pain*, 2025)
 Lendaro, E., Van der Sluis, C. K., Hermansson, L., Bunketorp-Käll, L., Burger, H., Keesom, E., Widehammar, C., Munoz-Novoa, M., McGuire, B. E., O'Reilly, P., Earley, E. J., Iqbal, S., Kristoffersen, M. B., Stockselius, A., Gudmundson, L., Hill, W., Diers, M., Turner, K. L., Weiss, T., & Ortiz-Catalan, M. (2025). Extended reality used in the treatment of phantom limb pain: a multicenter, double-blind, randomized controlled trial. *Pain*, 166(3), 571–586.
-* **DOI:** [10.1097/j.pain.0000000000003384](https://doi.org/10.1097/j.pain.0000000000003384)
-* **PubMed:** [PMID 39250328](https://pubmed.ncbi.nlm.nih.gov/39250328/)
-* **Open Access Full Text:** [PMC11808706](https://pmc.ncbi.nlm.nih.gov/articles/PMC11808706/)
-* **Trial Registration:** [ClinicalTrials.gov NCT03112928](https://clinicaltrials.gov/study/NCT03112928)
+* **DOI:** [10.1097/j.pain.0000000000003384](https://doi.org/10.1097/j.pain.0000000000003384) · **PubMed:** [PMID 39250328](https://pubmed.ncbi.nlm.nih.gov/39250328/) · **Open Access Full Text:** [PMC11808706](https://pmc.ncbi.nlm.nih.gov/articles/PMC11808706/)
+
+### Statistical Analysis Plan (*Trials*, 2022)
+The MATLAB analysis pipeline in `code/` implements the pre-specified confirmatory, imputation, sensitivity, ANCOVA, and subgroup analyses published prior to data analysis in:
+
+Lendaro, E., Earley, E. J., & Ortiz-Catalan, M. (2022). Statistical analysis plan for an international, double-blind, randomized controlled clinical trial on the use of phantom motor execution as a treatment for phantom limb pain. *Trials*, 23(1), 138.
+* **DOI:** [10.1186/s13063-021-05962-7](https://doi.org/10.1186/s13063-021-05962-7) · **PubMed:** [PMID 35152915](https://pubmed.ncbi.nlm.nih.gov/35152915/) · **Open Access Full Text:** [PMC8842736](https://pmc.ncbi.nlm.nih.gov/articles/PMC8842736/)
+
+### Study Protocol (*BMJ Open*, 2018)
+The multicenter, double-blind clinical trial design, eligibility criteria, PME/PMI intervention procedures, and outcome assessment schedule were pre-published in:
+
+Lendaro, E., Hermansson, L., Burger, H., Van der Sluis, C. K., McGuire, B. E., Pilch, M., Bunketorp-Käll, L., Kulbacka-Ortiz, K., Rignér, I., Stockselius, A., Gudmundson, L., Widehammar, C., Hill, W., Geers, S., & Ortiz-Catalan, M. (2018). Phantom motor execution as a treatment for phantom limb pain: protocol of an international, double-blind, randomised controlled clinical trial. *BMJ Open*, 8(7), e021039.
+* **DOI:** [10.1136/bmjopen-2017-021039](https://doi.org/10.1136/bmjopen-2017-021039) · **PubMed:** [PMID 30012784](https://pubmed.ncbi.nlm.nih.gov/30012784/) · **Open Access Full Text:** [PMC6082487](https://pmc.ncbi.nlm.nih.gov/articles/PMC6082487/)
 
 ---
 
